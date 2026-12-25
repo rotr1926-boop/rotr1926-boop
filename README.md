@@ -9,7 +9,13 @@ problems and contribute to meaningful projects.
 
 - **[WA Web Tweaks](https://github.com/rotr1926-boop/wa-web-tweaks)** — Dependency-free Manifest V3 browser extension for WhatsApp Web (Chrome/Firefox): OLED dark mode with custom palettes, deleted-message recovery, privacy blur, per-chat backgrounds and layout tweaks. Fully local, no telemetry, real-browser CDP smoke suite.
 
+- **[mnist-c](https://github.com/rotr1926-boop/mnist-c)** — Handwritten digit recognition from scratch in C11: a small LeNet-style CNN with exact backpropagation and Adam, trained on MNIST (**98.9% test accuracy**), CLI (`train`/`eval`/`predict`) and an SDL2 drawing GUI where you write a digit with the mouse and watch it predict.
+
+- **[mini-chess](https://github.com/rotr1926-boop/mini-chess)** — Complete UCI chess engine from scratch in C11: bitboards and magic attack tables, full legal rules, Zobrist hashing, alpha-beta search with transposition table, quiescence, PVS and pruning, tapered evaluation, perft-verified and responsive `stop`/`quit`.
+
 - **[mini-redis](https://github.com/rotr1926-boop/mini-redis)** — Redis-compatible in-memory server written in C11: single-threaded `epoll` event loop, binary-safe RESP2, strings/lists/hashes, millisecond TTL expiry and AOF persistence (`everysec`/`always`/`no`, atomic rewrite). Works with real `redis-cli` and `redis-benchmark`; differential-tested against Valkey.
+
+- **[mini-regex](https://github.com/rotr1926-boop/mini-regex)** — Linear-time regex engine in C11: Thompson NFA compiled to a Pike VM with capture groups, no backtracking, grep-like CLI. Differential-tested on thousands of cases against Python `re`; immune to catastrophic backtracking.
 
 - **[mini-httpd](https://github.com/rotr1926-boop/mini-httpd)** — Static HTTP/1.1 server in C11: worker threads with one `epoll` loop each, fully non-blocking I/O, `sendfile(2)`, keep-alive and pipelining, byte ranges, ETag/304, hardened path confinement. Benchmarked against nginx with `wrk`.
 
@@ -32,9 +38,10 @@ problems and contribute to meaningful projects.
 ### 💻 Tech stack
 
 - **Languages:** C, Python, C++, JavaScript
-- **Systems:** Linux, `epoll`, sockets, POSIX processes/signals, `mmap`, ncurses, `make`
+- **Systems:** Linux, `epoll`, sockets, POSIX processes/signals, `mmap`, pthreads, ncurses, SDL2, `make`
+- **Algorithms:** bitboards, alpha-beta search, neural networks/backprop, NFA/Pike VM, hashing
 - **Web / Extensions:** Vanilla JS, HTML, CSS (Manifest V3, no dependencies)
-- **Practices:** unit/integration tests, ASan/UBSan, CI with GitHub Actions, real benchmarks
+- **Practices:** unit/integration tests, differential testing, ASan/UBSan/TSan, CI with GitHub Actions, real benchmarks
 
 ### 🎯 Currently
 
