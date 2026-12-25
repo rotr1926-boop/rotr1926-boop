@@ -4,7 +4,9 @@ I'm a C and Python developer passionate about **open source** and **Linux**. Cur
 
 ### 🚀 Projects
 
-- **[Advent of Code](https://github.com/rotr1926-boop/advent-of-code)** — Problem-solving solutions in C and Python. Sharp algorithmic thinking and clean code practices.
+- **[WA Web Tweaks](https://github.com/rotr1926-boop/wa-web-tweaks)** — Dependency-free Manifest V3 browser extension for WhatsApp Web (Chrome/Firefox) with OLED dark mode, deleted-message recovery, privacy blur, per-chat backgrounds and layout tweaks. Fully local with no telemetry; tested with a real-browser CDP smoke suite.
+
+- **[Advent of Code](https://github.com/rotr1926-boop/aoc2026)** — Problem-solving solutions in C and Python (see also [2025](https://github.com/rotr1926-boop/aoc2025)). Sharp algorithmic thinking and clean code practices.
 
 - **[The Game of Life](https://github.com/rotr1926-boop/the-game-of-life)** — Conway's Game of Life implementation in C, built following antirez's tutorial. Demonstrates understanding of cellular automata and C fundamentals.
 
@@ -12,7 +14,8 @@ I'm a C and Python developer passionate about **open source** and **Linux**. Cur
 
 ### 💻 Tech Stack
 
-- **Languages:** C, Python, C++
+- **Languages:** C, Python, C++, JavaScript
+- **Web / Extensions:** Vanilla JS, HTML, CSS (Manifest V3, no dependencies)
 - **Interests:** Open Source, Linux, Systems Programming, Algorithms
 - **Approach:** Learning through building, clean code, documentation
 
