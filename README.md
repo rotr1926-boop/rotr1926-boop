@@ -11,7 +11,7 @@ problems and contribute to meaningful projects.
 
 - **[mnist-c](https://github.com/rotr1926-boop/mnist-c)** — Handwritten digit recognition from scratch in C11: a small LeNet-style CNN with exact backpropagation and Adam, trained on MNIST (**98.9% test accuracy**), CLI (`train`/`eval`/`predict`) and an SDL2 drawing GUI where you write a digit with the mouse and watch it predict.
 
-- **[mini-chess](https://github.com/rotr1926-boop/mini-chess)** — Complete UCI chess engine from scratch in C11: bitboards and magic attack tables, full legal rules, Zobrist hashing, alpha-beta search with transposition table, quiescence, PVS and pruning, tapered evaluation, perft-verified and responsive `stop`/`quit`.
+- **[mini-chess](https://github.com/rotr1926-boop/mini-chess)** — Complete UCI chess engine from scratch in C11: bitboards and magic attack tables, full legal rules, Zobrist hashing, alpha-beta search with transposition table, quiescence, PVS and pruning, tapered evaluation, perft-verified and responsive `stop`/`quit`, plus **mini-chess-gui**: a polished SDL2 graphical board to play against the engine with the mouse.
 
 - **[mini-redis](https://github.com/rotr1926-boop/mini-redis)** — Redis-compatible in-memory server written in C11: single-threaded `epoll` event loop, binary-safe RESP2, strings/lists/hashes, millisecond TTL expiry and AOF persistence (`everysec`/`always`/`no`, atomic rewrite). Works with real `redis-cli` and `redis-benchmark`; differential-tested against Valkey.
 
